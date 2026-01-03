@@ -13,18 +13,19 @@
 
 #### 管理员相关功能
 
+![输入图片说明](photo/image.png)
 ![输入图片说明](photoimage.png)
-![输入图片说明](photoimage.png)
-![输入图片说明](photoimage.png)
-![输入图片说明](photoimage.png)
-![输入图片说明](photoimage.png)
+![输入图片说明](photo/image1image.png)
+![输入图片说明](photo/image2.png)
+![输入图片说明](photo/image3.png)
 
 #### 普通员工相关功能
-![输入图片说明](photoimage.png)
+
+![输入图片说明](photo/image4.png)
 
 #### 人事专员相关功能
 
-![输入图片说明](photoimage.png)
+![输入图片说明](photo/image5.png)
 
 #####  数据表创建
 直接导入SQL文件即可。
